@@ -4,8 +4,8 @@ import { SiteFooter, SiteHeader } from "../site-chrome";
 const studies = [
   ["Afterglow", "Gerbera · Craspedia · Sea holly", "/IMG_9534.jpg"],
   ["Soft Orbit", "Dahlia · Astilbe · Dancing stems", "/IMG_9536.jpg"],
-  ["Blue Hour", "Anemone · Cosmos · Larkspur", "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=92"],
-  ["Field Note", "Chamomile · Scabiosa · Wild greens", "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=1400&q=92"],
+  ["Blue Hour", "Anemone · Cosmos · Larkspur", "/IMG_0642.jpg"],
+  ["Field Note", "Chamomile · Scabiosa · Wild greens", "/IMG_2057.jpg"],
 ];
 
 export default function WorkPage() {

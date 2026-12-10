@@ -2,10 +2,12 @@ import Link from "next/link";
 import { SiteFooter, SiteHeader } from "../site-chrome";
 
 const studies = [
-  ["Afterglow", "Gerbera · Craspedia · Sea holly", "/IMG_9534.jpg"],
-  ["Soft Orbit", "Dahlia · Astilbe · Dancing stems", "/IMG_9536.jpg"],
-  ["Blue Hour", "Anemone · Cosmos · Larkspur", "/IMG_0642.jpg"],
-  ["Field Note", "Chamomile · Scabiosa · Wild greens", "/IMG_2057.jpg"],
+  ["01", "/IMG_9534.jpg"],
+  ["02', "/IMG_9536.jpg"],
+  ["03", "/IMG_0642.jpg"],
+  ["04 "/IMG_2057.jpg"],
+  ["05 "/IMG_2058.jpg"],
+  ["06 "/IMG_2059.jpg"],
 ];
 
 export default function WorkPage() {

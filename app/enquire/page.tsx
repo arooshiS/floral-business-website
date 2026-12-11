@@ -26,15 +26,20 @@ export default function EnquirePage() {
   }
 
   return (
-    <main>
-      <SiteHeader />
-      <section className="enquire-page">
-        <div className="enquire-intro">
-          <p className="kicker">Enquiries / 2025—26</p>
-          <h1>Let&apos;s make<br /><em>it bloom.</em></h1>
-          <p>Tell us about your event, the season, the room, the feeling you&apos;re after, and we&apos;ll be in touch within two days.</p>
-          <div className="enquire-mark" aria-hidden="true">✺</div>
-        </div>
+  <main>
+  <SiteHeader />
+  <section className="enquire-page">
+    <div className="enquire-intro">
+      <p className="kicker">Enquiries / 2026—27</p>
+      <h1>
+        Share<br /><em>your vision.</em>
+      </h1>
+      <p>
+        Tell us about your event or occasion, the location, your desired colors and style, and whether you&apos;re envisioning an arrangement or a bouquet—plus a link to your moodboard if you have one. We&apos;ll be in touch within two days.
+      </p>
+      <div className="enquire-mark" aria-hidden="true">✺</div>
+    </div>
+
 
         {status === "sent" ? (
           <p className="success">Thank you. Your enquiry has been received, and we&apos;ll be in touch soon.</p>

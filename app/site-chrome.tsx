@@ -27,7 +27,7 @@ export function PoppyTrail() {
 
     const el = ref.current;
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const ease = reduceMotion ? 1 : 0.14; // lower = floatier drag
+    const ease = reduceMotion ? 1 : 0.35; // lower = floatier drag
     let x = -1000, y = -1000, targetX = x, targetY = y, frame;
 
     const move = (e) => {

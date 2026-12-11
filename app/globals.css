@@ -917,26 +917,17 @@ img {
 
 
 
-/* POPPY CURSOR — keep at the end of the file.
-   Needs public/poppy.svg; falls back to the normal cursor if it's missing. */
+/* POPPY THAT FOLLOWS THE CURSOR */
 
-/* POPPY CURSOR — keep at the end of the file */
-
-html,
-body {
-  cursor: url("/poppy-cursor.png") 24 24, auto;
-}
-
-a,
-button,
-select,
-.enquiry-form button,
-.enquiry-form select,
-.enquiry-form input[type="date"]::-webkit-calendar-picker-indicator,
-[role="button"] {
-  cursor: url("/poppy-cursor.png") 24 24, pointer;
-}
-
-.enquiry-form button:disabled {
-  cursor: url("/poppy-cursor.png") 24 24, wait;
+.poppy-trail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 140px;
+  height: auto;
+  margin: 14px 0 0 14px;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  transition: opacity .3s;
 }

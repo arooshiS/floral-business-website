@@ -888,6 +888,35 @@ img {
   }
 }
 
+/* WORK PAGE: compact heading */
+
+.page-mast.work-mast {
+  min-height: 0;
+  padding: 40px 3.5vw 24px;
+  display: block;
+}
+
+.page-mast.work-mast h1 {
+  font-size: clamp(40px, 5vw, 72px);
+  line-height: 1;
+  letter-spacing: -.05em;
+  margin: 0;
+}
+
+@media(max-width: 760px) {
+  .page-mast.work-mast {
+    padding: 32px 20px 20px;
+  }
+
+  .page-mast.work-mast h1 {
+    font-size: 40px;
+    margin: 0;
+  }
+}
+
+
+
+
 /* POPPY CURSOR — keep at the end of the file.
    Needs public/poppy.svg; falls back to the normal cursor if it's missing. */
 

@@ -11,7 +11,7 @@ export function SiteHeader() {
       <nav className={open ? "site-nav is-open" : "site-nav"} aria-label="Main navigation">
         <Link href="/work" onClick={() => setOpen(false)}>Work <sup>01</sup></Link>
         <Link href="/about" onClick={() => setOpen(false)}>About <sup>02</sup></Link>
-        <Link href="/services" onClick={() => setOpen(false)}>Services <sup>03</sup></Link>
+        <Link href="/enquire" onClick={() => setOpen(false)}>Enquire <sup>03</sup></Link>
       </nav>
       <button className="nav-toggle" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="Toggle menu"><span /><span /></button>
     </header>

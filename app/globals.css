@@ -920,9 +920,11 @@ img {
 /* POPPY CURSOR — keep at the end of the file.
    Needs public/poppy.svg; falls back to the normal cursor if it's missing. */
 
+/* POPPY CURSOR — keep at the end of the file */
+
 html,
 body {
-  cursor: url("/poppy.svg") 16 16, auto;
+  cursor: url("/poppy-cursor.png") 24 24, auto;
 }
 
 a,
@@ -932,9 +934,9 @@ select,
 .enquiry-form select,
 .enquiry-form input[type="date"]::-webkit-calendar-picker-indicator,
 [role="button"] {
-  cursor: url("/poppy.svg") 16 16, pointer;
+  cursor: url("/poppy-cursor.png") 24 24, pointer;
 }
 
 .enquiry-form button:disabled {
-  cursor: url("/poppy.svg") 16 16, wait;
+  cursor: url("/poppy-cursor.png") 24 24, wait;
 }

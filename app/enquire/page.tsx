@@ -2,49 +2,64 @@
 import { useState } from "react";
 import { SiteFooter, SiteHeader } from "../site-chrome";
 
+const FORM_URL = "https://formspree.io/f/mvkrabjn";
+
 export default function EnquirePage() {
   const [status, setStatus] = useState("");
+  const [errorMsg, setErrorMsg] = useState("");
 
   async function handleSubmit(e) {
     e.preventDefault();
+    const form = e.target;
     setStatus("sending");
+    setErrorMsg("");
     try {
-      const res = await fetch("https://formspree.io/f/YOUR_FORM_ID", {
+      const res = await fetch(FORM_URL, {
         method: "POST",
         headers: { Accept: "application/json" },
-        body: new FormData(e.target),
+        body: new FormData(form),
       });
       if (res.ok) {
         setStatus("sent");
-        e.target.reset();
+        form.reset();
       } else {
+        const data = await res.json().catch(() => null);
+        setErrorMsg(
+          data?.errors?.map((err) => err.message).join(" ") ||
+            "Something went wrong. Please try again."
+        );
         setStatus("error");
       }
     } catch {
+      setErrorMsg("Could not send. Please check your connection and try again.");
       setStatus("error");
     }
   }
 
   return (
-  <main>
-  <SiteHeader />
-  <section className="enquire-page">
-    <div className="enquire-intro">
-      <p className="kicker">Enquiries / 2026—27</p>
-      <h1>
-        Share<br /><em>your vision.</em>
-      </h1>
-      <p>
-        Tell us about your event or occasion, the location, your desired colors and style, and whether you&apos;re envisioning an arrangement or a bouquet—plus a link to your moodboard if you have one. We&apos;ll be in touch within two days.
-      </p>
-      <div className="enquire-mark" aria-hidden="true">✺</div>
-    </div>
-
+    <main>
+      <SiteHeader />
+      <section className="enquire-page">
+        <div className="enquire-intro">
+          <p className="kicker">Enquiries / 2026—27</p>
+          <h1>
+            Share<br /><em>your vision.</em>
+          </h1>
+          <p>
+            Tell us about your event or occasion, the location, your desired colors and style, and whether you&apos;re envisioning an arrangement or a bouquet—plus a link to your moodboard if you have one. We&apos;ll be in touch within two days.
+          </p>
+          <div className="enquire-mark" aria-hidden="true">✺</div>
+        </div>
 
         {status === "sent" ? (
           <p className="success">Thank you. Your enquiry has been received, and we&apos;ll be in touch soon.</p>
         ) : (
           <form className="enquiry-form" onSubmit={handleSubmit}>
+            {/* Email subject line for you */}
+            <input type="hidden" name="_subject" value="New enquiry — Setare Studio" />
+            {/* Spam trap: real visitors never see or fill this */}
+            <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" style={{ display: "none" }} />
+
             <div className="form-row">
               <label>
                 <span className="field-count">01</span>
@@ -94,9 +109,7 @@ export default function EnquirePage() {
               <span>↗</span>
             </button>
 
-            {status === "error" && (
-              <p className="success">Something went wrong. Please try again.</p>
-            )}
+            {status === "error" && <p className="success">{errorMsg}</p>}
           </form>
         )}
       </section>

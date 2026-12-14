@@ -492,7 +492,7 @@ img {
 
 .enquire-intro h1 {
   font-size: clamp(70px, 8vw, 120px);
-  margin: 45px 0;
+  margin: 45px 0 24px;
 }
 
 .enquire-intro>p:last-of-type {

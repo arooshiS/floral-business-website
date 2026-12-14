@@ -347,8 +347,7 @@ img {
 }
 
 .study-copy h2 {
-  font: 32px Georgia, serif;
-  font-size: clamp(18px, 1.8vw, 25px);
+  font: italic 15px Georgia, serif;
   margin: 0;
 }
 
@@ -804,7 +803,7 @@ img {
   }
 
   .study-copy h2 {
-    font-size: 18px;
+    font-size: 14px;
   }
 
   .study-copy p {

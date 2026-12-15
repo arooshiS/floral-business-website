@@ -60,7 +60,7 @@ export function PoppyTrail() {
 export function SiteFooter() {
   return (
     <>
-      <footer className="site-footer"><span>© 2026 Setare Studios</span><span>Flowers as a form of feeling</span><a href="https://instagram.com" target="_blank" rel="noreferrer">Instagram ↗</a></footer>
+      <footer className="site-footer"><span>© 2026 Setare Studios</span><span>Flowers as a form of feeling</span><a href="https://instagram.com/setare.studios" target="_blank" rel="noreferrer">Instagram ↗</a></footer>
       <PoppyTrail />
     </>
   );
